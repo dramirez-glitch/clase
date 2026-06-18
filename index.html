@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Procesadores de Texto</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f4f7fa;
+        }
+        header {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            text-align: center;
+            padding: 3rem 1rem;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        nav {
+            background: #1e3c72;
+            padding: 0.8rem;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: 500;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        section {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        section h2 {
+            color: #1e3c72;
+            margin-bottom: 1rem;
+            border-bottom: 3px solid #2a5298;
+            padding-bottom: 0.5rem;
+        }
+        section p {
+            margin-bottom: 1rem;
+            text-align: justify;
+        }
+        ul {
+            margin: 1rem 0;
+            padding-left: 1.5rem;
+        }
+        ul li {
+            margin-bottom: 0.5rem;
+        }
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+        .card {
+            background: #f8fafc;
+            border-radius: 8px;
+            padding: 1.5rem;
+            border-left: 4px solid #2a5298;
+        }
+        .card h3 {
+            color: #1e3c72;
+            margin-bottom: 0.5rem;
+        }
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 6px;
+            margin-bottom: 0.8rem;
+        }
+        footer {
+            background: #1e3c72;
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 2rem;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 0.8rem;
+            text-align: left;
+        }
+        th {
+            background: #1e3c72;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background: #f8fafc;
+        }
+        .hero-img {
+            width: 100%;
+            max-height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 1.5rem;
+            display: block;
+        }
+        section img.section-img {
+            width: 100%;
+            max-height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin: 1rem 0;
+        }
+        .img-right {
+            float: right;
+            margin: 0 0 1rem 1.5rem;
+            width: 320px;
+            border-radius: 8px;
+        }
+        .clearfix::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+        @media (max-width: 768px) {
+            .img-right {
+                float: none;
+                width: 100%;
+                margin: 1rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Procesadores de Texto</h1>
+        <p>Todo lo que necesitas saber sobre herramientas de edición documental</p>
+    </header>
+
+    <nav>
+        <a href="#que-es">¿Qué es?</a>
+        <a href="#historia">Historia</a>
+        <a href="#ejemplos">Ejemplos</a>
+        <a href="#caracteristicas">Características</a>
+        <a href="#ventajas">Ventajas</a>
+    </nav>
+
+    <div class="container">
+        <section id="que-es" class="clearfix">
+            <h2>¿Qué es un Procesador de Texto?</h2>
+            <img src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=600&q=80" alt="Escribiendo en una computadora" class="img-right">
+            <p>Un procesador de texto es un software informático que permite crear, editar, modificar y dar formato a documentos de texto. Es una herramienta fundamental tanto en el ámbito personal como profesional, facilitando la elaboración de cartas, informes, trabajos académicos y todo tipo de documentos escritos.</p>
+            <p>A diferencia de un simple editor de texto, un procesador de texto ofrece herramientas avanzadas como control de tipografía, inserción de imágenes, tablas, correctores ortográficos y mucho más.</p>
+        </section>
+
+        <section id="historia">
+            <h2>Historia</h2>
+            <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=800&q=80" alt="Evolución de la escritura" class="section-img">
+            <p>Los procesadores de texto han evolucionado enormemente desde sus inicios:</p>
+            <ul>
+                <li><strong>Años 70:</strong> Aparecen los primeros procesadores como <em>WordStar</em> y <em>WordPerfect</em>.</li>
+                <li><strong>Años 80:</strong> Microsoft lanza <em>Word</em> para MS-DOS en 1983.</li>
+                <li><strong>Años 90:</strong> Surgen alternativas gratuitas como <em>OpenOffice</em> y más tarde <em>LibreOffice</em>.</li>
+                <li><strong>Actualidad:</strong> Dominan los procesadores modernos como Microsoft Word, Google Docs y herramientas colaborativas en la nube.</li>
+            </ul>
+        </section>
+
+        <section id="ejemplos">
+            <h2>Ejemplos Populares</h2>
+            <div class="cards">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1604167494202-0ba2f1c1e35b?w=400&q=80" alt="Microsoft Word">
+                    <h3>Microsoft Word</h3>
+                    <p>El procesador más utilizado del mundo. Forma parte de Microsoft Office y ofrece herramientas profesionales para todo tipo de documentos.</p>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=400&q=80" alt="Google Docs">
+                    <h3>Google Docs</h3>
+                    <p>Procesador de texto en línea gratuito. Permite edición colaborativa en tiempo real y almacenamiento en la nube.</p>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1587614382344-4ecb093c22c4?w=400&q=80" alt="LibreOffice Writer">
+                    <h3>LibreOffice Writer</h3>
+                    <p>Alternativa gratuita y de código abierto. Compatible con múltiples formatos y muy utilizado en entornos educativos.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="caracteristicas">
+            <h2>Características Principales</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Característica</th>
+                        <th>Descripción</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Formato de texto</td>
+                        <td>Negrita, cursiva, subrayado, color, tamaño y fuente.</td>
+                    </tr>
+                    <tr>
+                        <td>Corrector ortográfico</td>
+                        <td>Detección y sugerencia de corrección de errores.</td>
+                    </tr>
+                    <tr>
+                        <td>Inserción multimedia</td>
+                        <td>Imágenes, tablas, gráficos, videos y enlaces.</td>
+                    </tr>
+                    <tr>
+                        <td>Plantillas</td>
+                        <td>Documentos prediseñados para diferentes usos.</td>
+                    </tr>
+                    <tr>
+                        <td>Colaboración</td>
+                        <td>Edición simultánea de varios usuarios (en la nube).</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="ventajas">
+            <h2>Ventajas de Usar un Procesador de Texto</h2>
+            <ul>
+                <li><strong>Facilidad de edición:</strong> Corregir y modificar textos sin tener que reescribir todo.</li>
+                <li><strong>Profesionalismo:</strong> Documentos con formato limpio y presentable.</li>
+                <li><strong>Ahorro de tiempo:</strong> Plantillas, atajos y herramientas automáticas.</li>
+                <li><strong>Almacenamiento digital:</strong> Ocupan menos espacio que el papel y se respaldan fácilmente.</li>
+                <li><strong>Compatibilidad:</strong> Los documentos se pueden compartir en múltiples formatos (PDF, DOCX, TXT).</li>
+            </ul>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Información sobre Procesadores de Texto | Creado con fines educativos</p>
+    </footer>
+</body>
+</html>
